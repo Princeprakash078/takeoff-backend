@@ -1,0 +1,34 @@
+
+version: "3"
+
+services:
+
+  gateway:
+    build: ./gateway
+    ports:
+      - "8000:8000"
+
+  deploy_engine:
+    build: ./deploy_engine
+    ports:
+      - "8500:8500"
+
+  model_registry:
+    build: ./model_registry
+    ports:
+      - "8600:8600"
+
+  agent_runtime:
+    build: ./agent_runtime
+    ports:
+      - "8700:8700"
+
+  mcp_tools:
+    build: ./mcp_tools
+    ports:
+      - "8800:8800"
+
+  analytics:
+    build: ./analytics_service
+    ports:
+      - "8900:8900"
